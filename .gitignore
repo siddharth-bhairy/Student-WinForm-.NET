@@ -1,0 +1,13 @@
+## Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## NuGet
+packages/
+*.nupkg
+
+## Others
+*.log
